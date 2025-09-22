@@ -1,0 +1,7 @@
+colorama
+art
+pyfiglet
+termcolor
+playsound==1.2.2
+tqdm
+rich
